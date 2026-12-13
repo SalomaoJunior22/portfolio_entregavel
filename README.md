@@ -1,13 +1,15 @@
 # Meu Portfólio
 
-Entrega parcial do projeto final: portfólio em React.
+Projeto final: portfólio em React que mostra meus repositórios do GitHub.
+
+**Deploy:** COLE_AQUI_O_LINK
 
 ## Escopo
 - **Início:** apresentação.
 - **Sobre:** tecnologias em estudo.
 - **Projetos:** repositórios vindos da API do GitHub.
 - Tema claro/escuro salvo no `localStorage`.
-- Próximos passos: contato, mais informações pessoais e deploy.
+- Próximos passos: contato e mais informações pessoais.
 
 ## Tecnologias
 React, Vite, React Router, Tailwind CSS e Context API.
@@ -16,6 +18,8 @@ React, Vite, React Router, Tailwind CSS e Context API.
 ```bash
 npm install
 npm run dev
+npm run lint
+npm run build
 ```
 
 ## Estrutura
@@ -28,7 +32,18 @@ src/
   hooks/       useTheme, useRepositories
 ```
 
-## Reflexão
-**Qual a importância de separar pages, components e services em um projeto React que está crescendo?**
+## Telas
+### Desktop
+![Tela no desktop](docs/desktop.png)
 
-Cada pasta passa a ter uma responsabilidade. As `pages` montam as telas ligadas às rotas, os `components` são peças reutilizáveis, como `Button` e `Card`, e os `services` concentram a comunicação com a API. Assim fica mais fácil encontrar o código, reaproveitar componentes e corrigir erros. Se o endereço da API mudar, por exemplo, a alteração é feita em `services`, sem mexer no visual das telas. Essa separação também facilita o trabalho em equipe e os testes.
+### Mobile
+![Tela no celular](docs/mobile.png)
+
+## Reflexão
+**Qual o impacto de ter um projeto documentado e publicado no seu portfólio como desenvolvedor?**
+
+Um projeto publicado mostra, na prática, que consigo levar uma ideia até o fim. Quem avalia pode usar o site e ver o código, em vez de apenas confiar no que escrevi no currículo. A documentação mostra que sei explicar o que fiz e que outra pessoa consegue rodar o projeto.
+
+**Por que o README é a primeira coisa que um recrutador lê?**
+
+Porque ele aparece logo na página do repositório e resume o projeto sem exigir a leitura do código. Em poucos minutos, a pessoa vê o objetivo, as tecnologias, as telas e o link para testar. Um README claro aumenta o interesse em olhar o restante.
