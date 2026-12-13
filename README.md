@@ -2,7 +2,7 @@
 
 Projeto final: portfólio em React que mostra meus repositórios do GitHub.
 
-**Deploy:** COLE_AQUI_O_LINK
+**Deploy:** https://portfolio-entregavel-i8c2.vercel.app/
 
 ## Escopo
 - **Início:** apresentação.
